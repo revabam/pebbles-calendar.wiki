@@ -24,4 +24,4 @@ Adds the subtopic object in the request body to the database.
 PUT /calendars/events
 Checks if the calendar_event object in the request body relates to a calendar_event object in the database, and if it does it updates the database object with the fields from the request body object. Else it returns an HTTP status code of 404.
 
-![ERD](https://docs.google.com/drawings/d/1r1pjDaLT-XldAE73rh8_KiaHH7EoACo5x8B7DBVkUdc/edit?usp=sharing)
+![ERD](https://docs.google.com/drawings/d/e/2PACX-1vSMgaAp3NQNb1wphNHaCeAQ3DaOq-ZpPfv_cxzrrZIHupJhKY3bjI0YZkiNVoc-ZeIFksHgrlTt6Uwa/pub?w=1116&h=902)
